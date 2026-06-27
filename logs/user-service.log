@@ -1,0 +1,317 @@
+2026-06-13 20:28:36.552 [INFO ] config.HibernateUtil - Инициализация SessionFactory...
+2026-06-13 20:28:38.094 [INFO ] config.HibernateUtil - SessionFactory успешно создана!
+2026-06-13 20:29:00.486 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=1, email=2, age=2
+2026-06-13 20:31:39.838 [INFO ] config.HibernateUtil - Инициализация SessionFactory...
+2026-06-13 20:31:41.039 [INFO ] config.HibernateUtil - SessionFactory успешно создана!
+2026-06-13 20:32:17.452 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=2, email=dsdas@mail.ru, age=23
+2026-06-13 20:33:29.091 [INFO ] dao.UserDao - Найдено 3 пользователей
+2026-06-13 20:33:29.091 [INFO ] service.UserServiceImpl - Найдено 3 пользователей
+2026-06-13 20:34:07.729 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Татьяна, email=tanuska@yandex.ru, age=23
+2026-06-13 20:34:07.767 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 5
+2026-06-13 20:34:07.768 [INFO ] service.UserServiceImpl - Пользователь успешно создан: User{id=5, name='Татьяна', email='tanuska@yandex.ru', age=23, createdAt=2026-06-13T20:34:07.741787100}
+2026-06-13 20:34:41.570 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 5
+2026-06-13 20:34:41.587 [INFO ] dao.UserDao - Пользователь с ID 5 успешно удалён
+2026-06-13 20:34:41.597 [INFO ] service.UserServiceImpl - Пользователь с ID 5 удалён
+2026-06-19 16:28:54.244 [INFO ] config.HibernateUtil - Инициализация SessionFactory...
+2026-06-19 16:28:55.903 [INFO ] config.HibernateUtil - SessionFactory успешно создана!
+2026-06-19 16:29:01.880 [INFO ] dao.UserDao - Найдено 3 пользователей
+2026-06-19 16:29:01.880 [INFO ] service.UserServiceImpl - Найдено 3 пользователей
+2026-06-19 21:11:26.517 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=al92@yandex.ru, age=34
+2026-06-19 21:11:26.523 [INFO ] service.UserServiceImpl - Пользователь успешно создан: User{id=null, name='Aleksei', email='al92@yandex.ru', age=34, createdAt=null}
+2026-06-19 23:19:05.198 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=al92@yandex.ru, age=34
+2026-06-19 23:19:05.204 [INFO ] service.UserServiceImpl - Пользователь успешно создан: User{id=null, name='Aleksei', email='al92@yandex.ru', age=34, createdAt=null}
+2026-06-19 23:19:12.573 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=, email=a@g.ru, age=20
+2026-06-20 16:58:33.163 [INFO ] service.UserServiceImpl - Найдено 0 пользователей
+2026-06-20 17:00:07.088 [INFO ] service.UserServiceImpl - Найдено 2 пользователей
+2026-06-20 17:07:54.559 [INFO ] service.UserServiceImpl - Найдено 0 пользователей
+2026-06-20 17:20:33.056 [WARN ] service.UserServiceImpl - Пользователь с ID 99 не найден
+2026-06-20 17:20:39.942 [WARN ] service.UserServiceImpl - Некорректный ID: 0
+2026-06-20 17:20:44.981 [WARN ] service.UserServiceImpl - Некорректный ID: null
+2026-06-20 17:21:55.693 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=a@g.ru, age=15
+2026-06-20 17:22:27.271 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=, age=20
+2026-06-20 17:39:05.217 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:39:05.221 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:49:29.592 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:49:29.598 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:50:19.902 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:50:19.908 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:52:18.331 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:52:18.335 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:53:06.986 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:53:06.990 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:53:06.993 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:53:06.993 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:54:14.222 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 99
+2026-06-20 17:55:48.940 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 1
+2026-06-20 17:55:48.945 [INFO ] service.UserServiceImpl - Пользователь с ID 1 удалён
+2026-06-20 17:56:32.922 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: null
+2026-06-20 17:56:44.120 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: null
+2026-06-20 17:56:54.875 [INFO ] service.UserServiceImpl - Найдено 2 пользователей
+2026-06-20 17:56:54.902 [WARN ] service.UserServiceImpl - Пользователь с ID 99 не найден
+2026-06-20 17:56:54.911 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 99
+2026-06-20 17:56:54.918 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=a@mail.ru, age=15
+2026-06-20 17:56:54.921 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=, age=20
+2026-06-20 17:56:54.925 [WARN ] service.UserServiceImpl - Некорректный ID: null
+2026-06-20 17:56:54.929 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:56:54.930 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:56:54.933 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=, email=a@mail.ru, age=20
+2026-06-20 17:56:54.937 [INFO ] service.UserServiceImpl - Найдено 0 пользователей
+2026-06-20 17:56:54.941 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:56:54.941 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:56:54.943 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:56:54.943 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:56:54.944 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:56:54.944 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:56:54.946 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 1
+2026-06-20 17:56:54.947 [INFO ] service.UserServiceImpl - Пользователь с ID 1 удалён
+2026-06-20 17:56:54.950 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: null
+2026-06-20 17:56:54.952 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=al92@yandex.ru, age=34
+2026-06-20 17:56:54.954 [INFO ] service.UserServiceImpl - Пользователь успешно создан: User{id=null, name='Aleksei', email='al92@yandex.ru', age=34, createdAt=null}
+2026-06-20 17:56:54.959 [WARN ] service.UserServiceImpl - Некорректный ID: 0
+2026-06-20 17:57:42.180 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 0
+2026-06-20 17:57:42.195 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: -1
+2026-06-20 17:57:49.956 [INFO ] service.UserServiceImpl - Найдено 2 пользователей
+2026-06-20 17:57:49.980 [WARN ] service.UserServiceImpl - Пользователь с ID 99 не найден
+2026-06-20 17:57:49.987 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 5
+2026-06-20 17:57:49.987 [WARN ] service.UserServiceImpl - Пользователь с ID 5 не найден для удаления
+2026-06-20 17:57:49.994 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 99
+2026-06-20 17:57:49.999 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=a@mail.ru, age=15
+2026-06-20 17:57:50.002 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=, age=20
+2026-06-20 17:57:50.004 [WARN ] service.UserServiceImpl - Некорректный ID: null
+2026-06-20 17:57:50.008 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:57:50.009 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:57:50.012 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=, email=a@mail.ru, age=20
+2026-06-20 17:57:50.014 [INFO ] service.UserServiceImpl - Найдено 0 пользователей
+2026-06-20 17:57:50.018 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:57:50.018 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:57:50.020 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 0
+2026-06-20 17:57:50.020 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: -1
+2026-06-20 17:57:50.022 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:57:50.023 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:57:50.023 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 17:57:50.023 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 17:57:50.026 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 1
+2026-06-20 17:57:50.026 [INFO ] service.UserServiceImpl - Пользователь с ID 1 удалён
+2026-06-20 17:57:50.028 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: null
+2026-06-20 17:57:50.030 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=al92@yandex.ru, age=34
+2026-06-20 17:57:50.032 [INFO ] service.UserServiceImpl - Пользователь успешно создан: User{id=null, name='Aleksei', email='al92@yandex.ru', age=34, createdAt=null}
+2026-06-20 17:57:50.035 [WARN ] service.UserServiceImpl - Некорректный ID: 0
+2026-06-20 18:15:10.283 [INFO ] service.UserServiceImpl - Найдено 2 пользователей
+2026-06-20 18:15:10.302 [WARN ] service.UserServiceImpl - Пользователь с ID 99 не найден
+2026-06-20 18:15:10.310 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 5
+2026-06-20 18:15:10.310 [WARN ] service.UserServiceImpl - Пользователь с ID 5 не найден для удаления
+2026-06-20 18:15:10.315 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 99
+2026-06-20 18:15:10.319 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=a@mail.ru, age=15
+2026-06-20 18:15:10.323 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=, age=20
+2026-06-20 18:15:10.325 [WARN ] service.UserServiceImpl - Некорректный ID: null
+2026-06-20 18:15:10.329 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 18:15:10.329 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 18:15:10.332 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=, email=a@mail.ru, age=20
+2026-06-20 18:15:10.334 [INFO ] service.UserServiceImpl - Найдено 0 пользователей
+2026-06-20 18:15:10.337 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 18:15:10.338 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 18:15:10.340 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 0
+2026-06-20 18:15:10.340 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: -1
+2026-06-20 18:15:10.343 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 18:15:10.343 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 18:15:10.343 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-20 18:15:10.343 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-20 18:15:10.347 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 1
+2026-06-20 18:15:10.347 [INFO ] service.UserServiceImpl - Пользователь с ID 1 удалён
+2026-06-20 18:15:10.349 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: null
+2026-06-20 18:15:10.351 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=al92@yandex.ru, age=34
+2026-06-20 18:15:10.353 [INFO ] service.UserServiceImpl - Пользователь успешно создан: User{id=null, name='Aleksei', email='al92@yandex.ru', age=34, createdAt=null}
+2026-06-20 18:15:10.356 [WARN ] service.UserServiceImpl - Некорректный ID: 0
+2026-06-20 18:15:19.175 [INFO ] config.HibernateUtil - Инициализация SessionFactory...
+2026-06-20 18:15:20.869 [INFO ] config.HibernateUtil - SessionFactory успешно создана!
+2026-06-20 18:15:36.324 [INFO ] dao.UserDao - Найдено 3 пользователей
+2026-06-20 18:15:36.325 [INFO ] service.UserServiceImpl - Найдено 3 пользователей
+2026-06-20 18:29:28.208 [INFO ] config.HibernateUtil - Инициализация SessionFactory...
+2026-06-20 18:29:29.471 [INFO ] config.HibernateUtil - SessionFactory успешно создана!
+2026-06-21 13:47:23.287 [INFO ] config.HibernateUtil - Инициализация SessionFactory...
+2026-06-21 13:47:25.027 [INFO ] config.HibernateUtil - SessionFactory успешно создана!
+2026-06-21 14:51:30.854 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 15:25:42.840 [INFO ] config.HibernateUtil - Инициализация SessionFactory...
+2026-06-21 15:25:44.091 [INFO ] config.HibernateUtil - SessionFactory успешно создана!
+2026-06-21 15:26:03.692 [INFO ] service.UserServiceImpl - Найдено 2 пользователей
+2026-06-21 15:26:03.715 [WARN ] service.UserServiceImpl - Пользователь с ID 99 не найден
+2026-06-21 15:26:03.724 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 5
+2026-06-21 15:26:03.724 [WARN ] service.UserServiceImpl - Пользователь с ID 5 не найден для удаления
+2026-06-21 15:26:03.730 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 99
+2026-06-21 15:26:03.737 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=a@mail.ru, age=15
+2026-06-21 15:26:03.741 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=, age=20
+2026-06-21 15:26:03.744 [WARN ] service.UserServiceImpl - Некорректный ID: null
+2026-06-21 15:26:03.748 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-21 15:26:03.749 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-21 15:26:03.752 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=, email=a@mail.ru, age=20
+2026-06-21 15:26:03.757 [INFO ] service.UserServiceImpl - Найдено 0 пользователей
+2026-06-21 15:26:03.762 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-21 15:26:03.762 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-21 15:26:03.764 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 0
+2026-06-21 15:26:03.764 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: -1
+2026-06-21 15:26:03.766 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-21 15:26:03.767 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-21 15:26:03.767 [INFO ] service.UserServiceImpl - Обновление пользователя с ID: 1
+2026-06-21 15:26:03.767 [INFO ] service.UserServiceImpl - Пользователь с ID 1 обновлён
+2026-06-21 15:26:03.769 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: 1
+2026-06-21 15:26:03.770 [INFO ] service.UserServiceImpl - Пользователь с ID 1 удалён
+2026-06-21 15:26:03.772 [INFO ] service.UserServiceImpl - Удаление пользователя с ID: null
+2026-06-21 15:26:03.775 [INFO ] service.UserServiceImpl - Создание нового пользователя: name=Aleksei, email=al92@yandex.ru, age=34
+2026-06-21 15:26:03.777 [INFO ] service.UserServiceImpl - Пользователь успешно создан: User{id=null, name='Aleksei', email='al92@yandex.ru', age=34, createdAt=null}
+2026-06-21 15:26:03.779 [WARN ] service.UserServiceImpl - Некорректный ID: 0
+2026-06-21 15:53:36.803 [INFO ] config.HibernateUtil - Инициализация SessionFactory...
+2026-06-21 15:53:38.029 [INFO ] config.HibernateUtil - SessionFactory успешно создана!
+2026-06-21 15:53:50.585 [INFO ] config.HibernateUtil - Инициализация SessionFactory...
+2026-06-21 15:53:51.820 [INFO ] config.HibernateUtil - SessionFactory успешно создана!
+2026-06-21 17:09:58.744 [INFO ] dao.UserDao - Найдено 0 пользователей
+2026-06-21 17:09:58.800 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 17:09:58.804 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 2
+2026-06-21 17:09:58.816 [INFO ] dao.UserDao - Найдено 2 пользователей
+2026-06-21 17:09:58.830 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 3
+2026-06-21 17:09:58.854 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 4
+2026-06-21 17:09:58.866 [WARN ] dao.UserDao - Невозможно удалить пользователя: id не указан
+2026-06-21 17:09:58.871 [WARN ] dao.UserDao - Невозможно обновить пользователя: id не указан
+2026-06-21 17:09:58.881 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 5
+2026-06-21 17:09:58.895 [INFO ] dao.UserDao - Пользователь с ID 5 успешно обновлён
+2026-06-21 17:09:58.908 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 6
+2026-06-21 17:09:58.911 [INFO ] dao.UserDao - Пользователь с ID 6 успешно удалён
+2026-06-21 17:09:58.918 [WARN ] dao.UserDao - Пользователь с ID 6 не найден
+2026-06-21 17:09:58.924 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден для удаления
+2026-06-21 17:09:58.933 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден
+2026-06-21 17:09:58.937 [WARN ] dao.UserDao - Попытка поиска с null ID
+2026-06-21 17:11:07.158 [INFO ] dao.UserDao - Найдено 0 пользователей
+2026-06-21 17:11:07.207 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 17:11:07.209 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 2
+2026-06-21 17:11:07.216 [INFO ] dao.UserDao - Найдено 2 пользователей
+2026-06-21 17:11:07.224 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 3
+2026-06-21 17:11:07.241 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 4
+2026-06-21 17:11:07.249 [WARN ] dao.UserDao - Невозможно удалить пользователя: id не указан
+2026-06-21 17:11:07.255 [WARN ] dao.UserDao - Невозможно обновить пользователя: id не указан
+2026-06-21 17:11:07.262 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 5
+2026-06-21 17:11:07.275 [INFO ] dao.UserDao - Пользователь с ID 5 успешно обновлён
+2026-06-21 17:11:07.287 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 6
+2026-06-21 17:11:07.290 [INFO ] dao.UserDao - Пользователь с ID 6 успешно удалён
+2026-06-21 17:11:07.297 [WARN ] dao.UserDao - Пользователь с ID 6 не найден
+2026-06-21 17:11:07.304 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден для удаления
+2026-06-21 17:11:07.312 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден
+2026-06-21 17:11:07.316 [WARN ] dao.UserDao - Попытка поиска с null ID
+2026-06-21 17:11:43.596 [INFO ] dao.UserDao - Найдено 0 пользователей
+2026-06-21 17:11:43.647 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 17:11:43.650 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 2
+2026-06-21 17:11:43.657 [INFO ] dao.UserDao - Найдено 2 пользователей
+2026-06-21 17:11:43.665 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 3
+2026-06-21 17:11:43.682 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 4
+2026-06-21 17:11:43.691 [WARN ] dao.UserDao - Невозможно удалить пользователя: id не указан
+2026-06-21 17:11:43.697 [WARN ] dao.UserDao - Невозможно обновить пользователя: id не указан
+2026-06-21 17:11:43.704 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 5
+2026-06-21 17:11:43.717 [INFO ] dao.UserDao - Пользователь с ID 5 успешно обновлён
+2026-06-21 17:11:43.728 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 6
+2026-06-21 17:11:43.732 [INFO ] dao.UserDao - Пользователь с ID 6 успешно удалён
+2026-06-21 17:11:43.738 [WARN ] dao.UserDao - Пользователь с ID 6 не найден
+2026-06-21 17:11:43.747 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден для удаления
+2026-06-21 17:11:43.755 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден
+2026-06-21 17:11:43.760 [WARN ] dao.UserDao - Попытка поиска с null ID
+2026-06-21 17:12:50.426 [INFO ] dao.UserDao - Найдено 0 пользователей
+2026-06-21 17:12:50.483 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 17:12:50.486 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 2
+2026-06-21 17:12:50.494 [INFO ] dao.UserDao - Найдено 2 пользователей
+2026-06-21 17:12:50.502 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 3
+2026-06-21 17:12:50.518 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 4
+2026-06-21 17:12:50.526 [WARN ] dao.UserDao - Невозможно удалить пользователя: id не указан
+2026-06-21 17:12:50.531 [WARN ] dao.UserDao - Невозможно обновить пользователя: id не указан
+2026-06-21 17:12:50.541 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 5
+2026-06-21 17:12:50.559 [INFO ] dao.UserDao - Пользователь с ID 5 успешно обновлён
+2026-06-21 17:12:50.570 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 6
+2026-06-21 17:12:50.574 [INFO ] dao.UserDao - Пользователь с ID 6 успешно удалён
+2026-06-21 17:12:50.581 [WARN ] dao.UserDao - Пользователь с ID 6 не найден
+2026-06-21 17:12:50.589 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден для удаления
+2026-06-21 17:12:50.597 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден
+2026-06-21 17:12:50.601 [WARN ] dao.UserDao - Попытка поиска с null ID
+2026-06-21 17:15:59.030 [INFO ] dao.UserDao - Найдено 0 пользователей
+2026-06-21 17:15:59.079 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 17:15:59.082 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 2
+2026-06-21 17:15:59.089 [INFO ] dao.UserDao - Найдено 2 пользователей
+2026-06-21 17:15:59.097 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 3
+2026-06-21 17:15:59.116 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 4
+2026-06-21 17:15:59.126 [WARN ] dao.UserDao - Невозможно удалить пользователя: id не указан
+2026-06-21 17:15:59.132 [WARN ] dao.UserDao - Невозможно обновить пользователя: id не указан
+2026-06-21 17:15:59.141 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 5
+2026-06-21 17:15:59.154 [INFO ] dao.UserDao - Пользователь с ID 5 успешно обновлён
+2026-06-21 17:15:59.164 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 6
+2026-06-21 17:15:59.168 [INFO ] dao.UserDao - Пользователь с ID 6 успешно удалён
+2026-06-21 17:15:59.175 [WARN ] dao.UserDao - Пользователь с ID 6 не найден
+2026-06-21 17:15:59.181 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден для удаления
+2026-06-21 17:15:59.188 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден
+2026-06-21 17:15:59.192 [WARN ] dao.UserDao - Попытка поиска с null ID
+2026-06-21 17:37:28.057 [INFO ] dao.UserDao - Найдено 0 пользователей
+2026-06-21 17:37:28.108 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 17:37:28.110 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 2
+2026-06-21 17:37:28.117 [INFO ] dao.UserDao - Найдено 2 пользователей
+2026-06-21 17:37:28.131 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 3
+2026-06-21 17:37:28.150 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 4
+2026-06-21 17:37:28.158 [WARN ] dao.UserDao - Невозможно удалить пользователя: id не указан
+2026-06-21 17:37:28.164 [WARN ] dao.UserDao - Невозможно обновить пользователя: id не указан
+2026-06-21 17:37:28.172 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 5
+2026-06-21 17:37:28.186 [INFO ] dao.UserDao - Пользователь с ID 5 успешно обновлён
+2026-06-21 17:37:28.198 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 6
+2026-06-21 17:37:28.202 [INFO ] dao.UserDao - Пользователь с ID 6 успешно удалён
+2026-06-21 17:37:28.209 [WARN ] dao.UserDao - Пользователь с ID 6 не найден
+2026-06-21 17:37:28.216 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден для удаления
+2026-06-21 17:37:28.225 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден
+2026-06-21 17:37:28.229 [WARN ] dao.UserDao - Попытка поиска с null ID
+2026-06-21 18:03:08.789 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 18:03:41.897 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 18:06:02.800 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 18:09:51.321 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 18:09:51.325 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 2
+2026-06-21 18:09:51.501 [INFO ] dao.UserDao - Найдено 2 пользователей
+2026-06-21 18:20:06.179 [INFO ] dao.UserDao - Найдено 0 пользователей
+2026-06-21 18:20:06.236 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 18:20:06.239 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 2
+2026-06-21 18:20:06.249 [INFO ] dao.UserDao - Найдено 2 пользователей
+2026-06-21 18:20:06.264 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 3
+2026-06-21 18:20:06.286 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 4
+2026-06-21 18:20:06.297 [WARN ] dao.UserDao - Невозможно удалить пользователя: id не указан
+2026-06-21 18:20:06.302 [WARN ] dao.UserDao - Невозможно обновить пользователя: id не указан
+2026-06-21 18:20:06.311 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 5
+2026-06-21 18:20:06.325 [INFO ] dao.UserDao - Пользователь с ID 5 успешно обновлён
+2026-06-21 18:20:06.339 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 6
+2026-06-21 18:20:06.343 [INFO ] dao.UserDao - Пользователь с ID 6 успешно удалён
+2026-06-21 18:20:06.350 [WARN ] dao.UserDao - Пользователь с ID 6 не найден
+2026-06-21 18:20:06.358 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден для удаления
+2026-06-21 18:20:06.367 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден
+2026-06-21 18:20:06.371 [WARN ] dao.UserDao - Попытка поиска с null ID
+2026-06-21 19:02:22.514 [INFO ] dao.UserDao - Найдено 0 пользователей
+2026-06-21 19:02:22.567 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 19:02:22.570 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 2
+2026-06-21 19:02:22.578 [INFO ] dao.UserDao - Найдено 2 пользователей
+2026-06-21 19:02:22.588 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 3
+2026-06-21 19:02:22.608 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 4
+2026-06-21 19:02:22.616 [WARN ] dao.UserDao - Невозможно удалить пользователя: id не указан
+2026-06-21 19:02:22.622 [WARN ] dao.UserDao - Невозможно обновить пользователя: id не указан
+2026-06-21 19:02:22.630 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 5
+2026-06-21 19:02:22.646 [INFO ] dao.UserDao - Пользователь с ID 5 успешно обновлён
+2026-06-21 19:02:22.656 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 6
+2026-06-21 19:02:22.660 [INFO ] dao.UserDao - Пользователь с ID 6 успешно удалён
+2026-06-21 19:02:22.666 [WARN ] dao.UserDao - Пользователь с ID 6 не найден
+2026-06-21 19:02:22.672 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден для удаления
+2026-06-21 19:02:22.681 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден
+2026-06-21 19:02:22.684 [WARN ] dao.UserDao - Попытка поиска с null ID
+2026-06-21 19:02:33.139 [INFO ] dao.UserDao - Найдено 0 пользователей
+2026-06-21 19:02:33.190 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 1
+2026-06-21 19:02:33.193 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 2
+2026-06-21 19:02:33.199 [INFO ] dao.UserDao - Найдено 2 пользователей
+2026-06-21 19:02:33.208 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 3
+2026-06-21 19:02:33.224 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 4
+2026-06-21 19:02:33.233 [WARN ] dao.UserDao - Невозможно удалить пользователя: id не указан
+2026-06-21 19:02:33.238 [WARN ] dao.UserDao - Невозможно обновить пользователя: id не указан
+2026-06-21 19:02:33.247 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 5
+2026-06-21 19:02:33.260 [INFO ] dao.UserDao - Пользователь с ID 5 успешно обновлён
+2026-06-21 19:02:33.271 [INFO ] dao.UserDao - Пользователь успешно сохранён с ID: 6
+2026-06-21 19:02:33.275 [INFO ] dao.UserDao - Пользователь с ID 6 успешно удалён
+2026-06-21 19:02:33.282 [WARN ] dao.UserDao - Пользователь с ID 6 не найден
+2026-06-21 19:02:33.290 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден для удаления
+2026-06-21 19:02:33.297 [WARN ] dao.UserDao - Пользователь с ID 9999 не найден
+2026-06-21 19:02:33.300 [WARN ] dao.UserDao - Попытка поиска с null ID
+2026-06-21 19:02:49.877 [INFO ] config.HibernateUtil - Инициализация SessionFactory...
+2026-06-21 19:02:51.297 [INFO ] config.HibernateUtil - SessionFactory успешно создана!
